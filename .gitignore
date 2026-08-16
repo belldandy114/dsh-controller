@@ -1,0 +1,14 @@
+# 构建/运行生成物（exe 通过 GitHub Release 分发）
+DshController.exe
+dshctl.exe
+app.ico
+
+# 首次运行自动生成
+dsh-controller.json
+dsh.log
+dsh.pid
+
+# 临时/测试
+_test/
+_clean*/
+_fakehome/
