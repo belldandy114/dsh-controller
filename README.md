@@ -4,6 +4,11 @@
 停止时会结束 DSH 的完整进程树，并**强制释放对应端口**（默认 3080），
 即使 DSH 不是本工具启动的也能停掉并释放端口。
 
+## 下载
+
+从 **GitHub Releases** 下载 `DshController.exe`（单文件，双击即用）：
+<https://github.com/belldandy114/dsh-controller/releases>
+
 ## 分发给别人（单文件）
 
 **只需发 `DshController.exe` 这一个文件**。它完全自包含：
